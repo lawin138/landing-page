@@ -157,10 +157,26 @@ body{
     float:left;
     border-radius:50%;
 }
+@media(max-width:500px){
+    .menubar .h1-1{
+        float:none;
+        display:block;
+        margin:0 auto;
+        font-size: 22px;
+        padding:5px; 
+        width:35%;
+        text-align: center;
+    }
+}
 .menubar .h1-1 .span-1{
     font-size: 35px;
     color:#01fde4;
     font-weight: 800;
+}
+@media(max-width:500px){
+    .menubar .h1-1 .span-1 {
+        font-size: 22px;
+    }
 }
 .menubar .ul-1{
     float:right;
