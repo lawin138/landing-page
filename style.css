@@ -1,0 +1,194 @@
+ol {
+  list-style: dot;
+}
+ul {
+  list-style-type: disc;
+}
+
+/*以下table便沒有邊線,沒有分隔空間*/
+/*table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+*/
+/*separate=便有border線了*/
+table {
+  border-collapse: separate;
+  -webkit-border-horizontal-spacing: 2px;
+  -webkit-border-vertical-spacing: 2px;
+}
+/*border-horizontal-spacing表格上,下之間有2px的空間,0px,便沒有*/
+/*border-vertical-spacing表格上右,下之間有2px的空間,0px,便沒有*/
+
+/*The link of Google Font All*/
+@import url('https://fonts.googleapis.com/css?family=open+Sans&display=swap');
+/*https://yeun.github.io/open-color/*/
+@import url('https://fonts.googleapis.com/earlyaccess/cwtexkai.css');
+/*adobe楷體中文  ,code: font-family: "cwTeKai", serif; */
+@import url('https://fonts.googleapis.com/earlyaccess/cwtexming.css');
+/*adobe明細體中文,  code: font-family:"cwTeMing", serif*/
+@import url('https://fonts.googleapis.com/css?family=Muli&display=swap');
+/*瘦長標題字*/
+@import url('https://fonts.googleapis.com/css?family=Ubuntu');
+/*瘦長中體內文字字*/
+@import url('https://fonts.googleapis.com/css?family=Noto+sans+TC:100,200,400,500,600,700,800,900&display=swap');
+/*思源正黑體英文,   code: font-family: "Noto sans TC", sans-serif; */
+@import url("https://fonts.googleapis.com/css2?family='Roboto', sans-serif");
+/*adobe中細體英文,端正方字 'Roboto', sans-serif */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap');
+/*poppins 是瘦長中型英文字體*/
+@import url('https://fonts.googleapis.com/css?family=Lato&display=swap');
+/*英文正體小圓角,大方好看*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+/*英文中型大小,線形字*/
+@import url('https://fonts.googleapis.com/css?family=Questrial&display=swap');
+/*英文正字*/
+@import url('https://fonts.googleapis.com/css?family=Muli&display=swap');
+
+/*white-space system(px)
+   2/4/6/8/12/16/24/32/48/64/80/96/128/
+*/
+
+/*
+   font size:
+    16px X  
+   16px X 62.5% = 10px;
+    16px X 75% = 12px;
+    16px X 87.5%=14px;
+*/
+
+* {
+  box-sizing: inherit;
+  margin: 0;
+  padding: 0;
+}
+html {
+  font-size: 62.5%;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --primary-color: --shades-color: --accent-color: ;
+}
+
+body {
+  height: 100vh;
+  box-sizing: border-box;
+  font-family: 'Noto', sans-serif;
+}
+.banner {
+  height: 100%;
+  width: 100%;
+  background-image: linear-gradient(#000000cc, #000000e6), url('./image/street-1.jpg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+
+.menubar {
+  width: 85%;
+  margin: 0 auto;
+  padding: 35px;
+}
+.menubar .h1-1 {
+  background-color: #fff;
+  font-size: 35px;
+  padding: 15px;
+  float: left;
+  border-radius: 50%;
+}
+@media (max-width: 500px) {
+  .menubar .h1-1 {
+    float: none;
+    display: block;
+    margin: 0 auto;
+    font-size: 22px;
+    padding: 5px;
+    width: 35%;
+    text-align: center;
+  }
+}
+.menubar .h1-1 .span-1 {
+  font-size: 35px;
+  color: #01fde4;
+  font-weight: 800;
+}
+@media (max-width: 500px) {
+  .menubar .h1-1 .span-1 {
+    font-size: 22px;
+  }
+}
+.menubar .ul-1 {
+  float: right;
+}
+.menubar .ul-1 .li-1 {
+  display: inline-block;
+  margin-right: 20px;
+  padding: 12px;
+  /* border-radius: 100%;
+    background-color: rgba(254, 253, 253, 0.33); */
+}
+.menubar .ul-1 .li-1 a {
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff;
+}
+.menubar .ul-1 .li-1 a:hover {
+  color: #01fde4;
+  transition: 0.5s;
+}
+.content {
+  max-width: 550px;
+  height: 350px;
+  margin: 0 auto;
+  margin-top: 200px;
+  z-index: 10;
+  text-align: center;
+}
+.content .h1-2 {
+  font-size: 70px;
+  color: #fff;
+  padding-bottom: 10px;
+}
+
+.content .p-1 {
+  font-size: 16px;
+  color: #ffffff7e;
+  font-weight: 200;
+}
+.content .btn {
+  width: 180px;
+  overflow: hidden;
+  border: 1.5px solid #fff;
+  display: inline-block;
+  color: #fff;
+  border-radius: 25px;
+  font-size: 22px;
+  padding: 15px;
+  margin-right: 15px;
+  margin-left: 15px;
+  margin-top: 50px;
+  position: relative;
+  z-index: 1;
+}
+
+.content .btn span {
+  width: 0;
+  height: 100%;
+  background-color: #01fde4;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  border-radius: 25px;
+  z-index: -1;
+  transition: 0.5s;
+}
+.content .btn:hover span {
+  width: 100%;
+}
+.content .btn:hover {
+  border: none;
+}
